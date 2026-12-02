@@ -9,8 +9,8 @@ import { breadcrumbLd } from "@/lib/seo";
 const crumbs = [{ name: "Home", href: "/" }, { name: "Contact", href: "/contact" }];
 const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(`${site.address.street}, ${site.address.city}, ${site.address.region} ${site.address.postalCode}`)}&output=embed`;
 ---
-<BaseLayout title="Contact Velmora Aesthetics, Scottsdale" description={`Visit us at ${site.address.street}, Scottsdale. Call ${site.phone}, send a message, or book online. Hours, parking and directions.`} jsonLd={[breadcrumbLd(crumbs)]}>
-  <PageHero eyebrow="Contact" title="Find us in Scottsdale" lede="Second floor, north side of Camelback, with covered parking in the garage behind the building. Validated for two hours." crumbs={crumbs} compact />
+<BaseLayout title="Contact Velmora Aesthetics, Old Town Scottsdale" description={`Visit us at ${site.address.street}, Scottsdale. Call ${site.phone}, send a message, or book online. Hours, parking and directions.`} jsonLd={[breadcrumbLd(crumbs)]}>
+  <PageHero eyebrow="Contact" title="Find us in Old Town" lede="Second floor, north side of Camelback, with covered parking in the garage behind the building. Validated for two hours." crumbs={crumbs} compact />
   <section class="pb-section">
     <div class="mx-auto grid max-w-content gap-10 px-4 md:px-8 lg:grid-cols-12 xl:px-12">
       <div class="space-y-8 lg:col-span-5">
@@ -29,7 +29,7 @@ const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(`${site.addre
         </div>
         <div class="reveal overflow-hidden rounded-md border border-stone/40" data-delay="120">
           <div class="relative" data-map>
-            <Picture name="desert-01" alt="Warm desert light near Scottsdale" ratio="4/3" sizes="(min-width: 1024px) 40vw, 100vw" />
+            <Picture name="desert-01" alt="Warm desert light near Old Town Scottsdale" ratio="4/3" sizes="(min-width: 1024px) 40vw, 100vw" />
             <button type="button" class="absolute inset-0 flex items-end justify-center bg-gradient-to-t from-espresso/70 to-transparent p-5 text-fluid-sm font-semibold text-bone" data-map-load>Load interactive map (Google)</button>
           </div>
         </div>

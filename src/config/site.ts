@@ -21,11 +21,11 @@ export const site = {
     region: "AZ",
     postalCode: "85251",
     country: "US",
-    // Fictional coordinates near Scottsdale.
+    // Fictional coordinates near Old Town Scottsdale.
     lat: 33.5019,
     lng: -111.9264,
     mapsUrl: "https://maps.google.com/?q=7150+E+Camelback+Rd+Scottsdale+AZ+85251",
-    neighborhood: "Scottsdale",
+    neighborhood: "Old Town Scottsdale",
   },
 
   // Hours drive the booking-flow time slots. 24h clock, local time.
